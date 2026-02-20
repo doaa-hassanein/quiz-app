@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Quiz App</h1>
+            <div class="score-container">
+                Score: <span id="score">0</span>/<span id="total-questions">0</span>
+            </div>
+        </header>
+
+        <main>
+            <div id="quiz-container">
+                <!-- Questions will be loaded here by JavaScript -->
+                <div class="question-container" id="question-container">
+                    <h2 id="question-text"></h2>
+                    <div class="options-container" id="options-container"></div>
+                </div>
+
+                <div class="controls">
+                    <button id="next-btn" class="btn hidden">Next</button>
+                    <button id="submit-btn" class="btn hidden">Submit</button>
+                </div>
+            </div>
+
+            <div id="result-container" class="hidden">
+                <h2>🎉 Quiz Completed!</h2>
+                <p>Your score: <span id="final-score"></span></p>
+                <p id="result-message"></p>
+                <button id="restart-btn" class="btn">Restart Quiz</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
